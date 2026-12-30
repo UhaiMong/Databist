@@ -35,7 +35,7 @@ export default async function PortfolioPage() {
         imageSrc="/portfolioBanner.jpg"
         overlayClass="bg-linear-to-b from-brand/30 via-brand-dark/40 to-brand/70"
       />
-      <div className="container mx-auto px-4 py-7">
+      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
         <PortfolioGrid items={items} />
       </div>
     </section>
